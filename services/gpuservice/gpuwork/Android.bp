@@ -36,6 +36,7 @@ cc_library_shared {
         "libstatssocket",
         "libutils",
     ],
+    system_shared_libs: ["libc"],
     export_include_dirs: [
         "include",
     ],
